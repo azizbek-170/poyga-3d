@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Poyga</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./kutubxona/three.module.js", "rapier": "./kutubxona/rapier.js" } }</script>
+</head>
+<body>
+<canvas id="sahna"></canvas>
+<canvas id="hud"></canvas>
+
+<div id="chap" class="sensorli"><button data-t="chap">◀</button><button data-t="ong">▶</button></div>
+<div id="ongda" class="sensorli">
+  <button data-t="pauza">PAUZA</button><button data-t="nitro">NITRO</button>
+  <button data-t="orqa">ORQAGA</button><button data-t="tormoz">TORMOZ</button>
+</div>
+
+<div id="oyna">
+  <h1 id="sarlavha">POYGA</h1>
+  <p id="matn">Yuklanmoqda…</p>
+  <div id="tanlov" hidden>
+    <div class="qator" id="oyinchilarQatori"><span>O'YINCHI</span><div id="oyinchilar"></div></div>
+    <div class="qator"><span>TRASSA</span><div id="trassalar"></div></div>
+    <div class="qator"><span>MASHINA</span><div id="mashinalar"></div></div>
+    <div class="qator" id="ikkinchiQator" hidden><span>2-MASHINA</span><div id="mashinalar2"></div></div>
+    <div class="qator"><span>RAQIBLAR</span><div id="darajalar"></div></div>
+    <div class="qator"><span>USLUB</span><div id="uslublar"></div></div>
+    <div class="qator"><span>SIFAT</span><div id="sifatlar"></div></div>
+    <p id="malumot"></p>
+  </div>
+  <canvas id="grafik" width="560" height="230" hidden></canvas>
+  <video id="video" muted loop playsinline hidden></video>
+  <div id="amallar"><button id="boshla" hidden>START</button><button id="menyuga" hidden>MENYU</button></div>
+</div>
+
+<script type="module" src="js/oyin.js"></script>
+<noscript>O'yin uchun JavaScript yoqilgan bo'lishi kerak.</noscript>
+</body>
+</html>
