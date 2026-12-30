@@ -12,6 +12,9 @@ import { kadrgaChiz, ekranga, togridan } from './uslub.js';
 import { boshqaruvniUla, odamBoshqar, qoyVor, sensor } from './boshqaruv.js';
 import { hudChiz, hudTozala, hudKino, vaqtMatni, grafikChiz, grafikBoshla } from './hud.js';
 import { OVOZ, ovozniYoq, ovozAlmashtir, motorOvozi, musiqaniYukla, musiqaKuchi, zarbniOl } from './ovoz.js';
+import { TIL } from './til.js';
+
+const VIDEO_TIL = TIL === 'uz' ? '' : '_' + TIL;      // videodagi yozuv ham tanlangan tilda
 
 const $ = id => document.getElementById(id);
 
@@ -85,7 +88,7 @@ function malumot() {
 const videolar = {};
 async function videoQoy(tur) {
   try {
-    videolar[tur] ??= fetch(`video/${tur}.webm`).then(j => { if (!j.ok) throw 0; return j.blob(); }).then(b => URL.createObjectURL(b));
+    videolar[tur] ??= fetch(`video/${tur}${VIDEO_TIL}.webm`).then(j => { if (!j.ok) throw 0; return j.blob(); }).then(b => URL.createObjectURL(b));
     const url = await videolar[tur], v = $('video');
     if (TRASSALAR[P.trassa].tur !== tur || v.src === url) return;
     v.src = url; if (P.holat === 'menyu') await v.play();
