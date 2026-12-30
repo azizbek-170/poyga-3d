@@ -1,5 +1,9 @@
 # Poyga — 3D mashina poygasi
 
+### ▶ [Brauzerda oʻynash](https://azizbek-170.github.io/poyga-3d/)
+
+[![Poyga oʻyinidan kadr](rasm.jpg)](https://azizbek-170.github.io/poyga-3d/)
+
 **Ishga tushirish:** PyCharm'da `main.py` ni oching va ▶ Run bosing. O'yin brauzerda ochiladi.
 Hech narsa o'rnatish shart emas, internet ham kerak emas.
 
