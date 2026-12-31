@@ -1,8 +1,10 @@
 # Poyga — 3D mashina poygasi
 
-### ▶ [Brauzerda oʻynash](https://azizbek-170.github.io/poyga-3d/)
+### ▶ [Brauzerda oʻynash](https://poyga-3d.pages.dev/)
 
-[![Poyga oʻyinidan kadr](rasm.jpg)](https://azizbek-170.github.io/poyga-3d/)
+[![Poyga oʻyinidan kadr](rasm.jpg)](https://poyga-3d.pages.dev/)
+
+**Zaxira havola:** https://azizbek-170.github.io/poyga-3d/
 
 **Tillar / Languages / Языки:** O'zbekcha, English, Русский. Til menyudagi tugmalar bilan tanlanadi, matnlar `web/js/tarjima.js` da.
 
